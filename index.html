@@ -78,6 +78,19 @@
         Visit Google
     </a>
 
+    <script>
+        const newsletterForm = document.getElementById('newsletter-form');
+
+        newsletterForm.addEventListener('submit', function(event) {
+
+            event.preventDefault();
+
+            document.getElementById('newsletter-success').style.display = 'block';
+
+        });
+    </script>
+    
+
 </body>
 
 </html>
