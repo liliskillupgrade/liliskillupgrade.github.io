@@ -38,6 +38,14 @@
         Contact Us
     </button>
 
+    <h2>Product</h2>
+
+    <p>
+        <strong>Analytics T-Shirt</strong><br>
+        Product ID: SKU-001<br>
+        Price: €25
+    </p>
+
     <button id="product-button">
         View Product
     </button>
@@ -79,19 +87,27 @@
     </a>
 
     <script>
+        
         const newsletterForm = document.getElementById('newsletter-form');
-
         newsletterForm.addEventListener('submit', function(event) {
-
             event.preventDefault();
-
             document.getElementById('newsletter-success').style.display = 'block';
-
             dataLayer.push({
                 event: 'newsletter_signup'
             });
-
         });
+
+        const productButton = document.getElementById('product-button');
+        productButton.addEventListener('click', function() {     
+            dataLayer.push({
+                event: 'product_view',
+                product_id: 'SKU-001',
+                product_name: 'Analytics T-Shirt',
+                product_price: 25,
+                currency: 'EUR'
+            });
+        });
+        
     </script>
     
 
