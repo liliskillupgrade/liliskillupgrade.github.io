@@ -87,6 +87,10 @@
 
             document.getElementById('newsletter-success').style.display = 'block';
 
+            dataLayer.push({
+                event: 'newsletter_signup'
+            });
+
         });
     </script>
     
